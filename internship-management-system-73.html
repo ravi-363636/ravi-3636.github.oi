@@ -1,0 +1,25 @@
+<html><head></head><body>import html2canvas from "html2canvas";
+import jsPDF from "jspdf";
+
+export async function downloadElementAsPdf(el: HTMLElement, filename: string, orientation: "portrait" | "landscape" = "landscape") {
+  const canvas = await html2canvas(el, { scale: 3, useCORS: true, backgroundColor: "#ffffff" });
+  const img = canvas.toDataURL("image/png");
+  const pdf = new jsPDF({ orientation, unit: "pt", format: "a4" });
+  const pw = pdf.internal.pageSize.getWidth();
+  const ph = pdf.internal.pageSize.getHeight();
+  const ratio = Math.min(pw / canvas.width, ph / canvas.height);
+  const w = canvas.width * ratio;
+  const h = canvas.height * ratio;
+  pdf.addImage(img, "PNG", (pw - w) / 2, (ph - h) / 2, w, h);
+  pdf.save(filename);
+}
+
+export function printElement(el: HTMLElement) {
+  const w = window.open("", "_blank", "width=1200,height=800");
+  if (!w) return;
+  w.document.write(`<title>Print</title>
+    <script src="https://cdn.tailwindcss.com/"></script>
+  ${el.outerHTML}<script>setTimeout(()=>window.print(),500)</script>`);
+  w.document.close();
+}
+</body></html>

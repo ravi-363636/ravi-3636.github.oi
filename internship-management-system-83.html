@@ -1,0 +1,633 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+<meta name="ProgId" content="Excel.Sheet"/>
+<meta name="Generator" content="Aspose.Cells 25.7"/>
+<link rel="File-List" href="_files_files/filelist.xml"/>
+<link rel="Edit-Time-Data" href="_files_files/editdata.mso"/>
+<link rel="OLE-Object-Data" href="_files_files/oledata.mso"/>
+<!--[if gte mso 9]><xml>
+ <o:DocumentProperties>
+</o:DocumentProperties>
+</xml><![endif]-->
+<style>
+<!--table
+ {mso-displayed-decimal-separator:"\.";
+ mso-displayed-thousand-separator:"\,";}
+@page
+ {
+ mso-header-data:"";
+ mso-footer-data:"";
+ margin:1in 0.75in 1in 0.75in;
+ mso-header-margin:0.5in;
+ mso-footer-margin:0.5in;
+ mso-page-orientation:Portrait;
+ }
+tr
+ {mso-height-source:auto;
+ mso-ruby-visibility:none;}
+col
+ {mso-width-source:auto;
+ mso-ruby-visibility:none;}
+br
+ {mso-data-placement:same-cell;}
+ruby
+ {ruby-align:start;}
+.style0
+ {
+ mso-number-format:General;
+ text-align:general;
+ vertical-align:middle;
+ white-space:nowrap;
+ background:auto;
+ mso-pattern:auto;
+ color:#000000;
+ font-size:10pt;
+ font-weight:400;
+ font-style:normal;
+ font-family:Arial,sans-serif;
+ mso-protection:locked visible;
+ mso-style-name:Normal;
+ mso-style-id:0;}
+td
+ {mso-style-parent:style0;
+ mso-number-format:General;
+ text-align:general;
+ vertical-align:middle;
+ white-space:nowrap;
+ background:auto;
+ mso-pattern:auto;
+ color:#000000;
+ font-size:10pt;
+ font-weight:400;
+ font-style:normal;
+ font-family:Arial,sans-serif;
+ mso-protection:locked visible;
+ mso-ignore:padding;
+ }
+.x15
+ {
+ mso-number-format:General;
+ text-align:general;
+ vertical-align:middle;
+ white-space:nowrap;
+ background:auto;
+ mso-pattern:auto;
+ color:#000000;
+ font-size:10pt;
+ font-weight:400;
+ font-style:normal;
+ font-family:Arial,sans-serif;
+ mso-protection:locked visible;
+ }
+-->
+</style>
+<!--[if gte mso 9]><xml>
+ <x:ExcelWorkbook>
+  <x:ExcelWorksheets>
+   <x:ExcelWorksheet>
+    <x:Name>Sheet1</x:Name>
+<x:WorksheetOptions>
+ <x:StandardWidth>2048</x:StandardWidth>
+ <x:Print>
+  <x:ValidPrinterInfo/>
+  <x:PaperSizeIndex>1</x:PaperSizeIndex>
+  <x:HorizontalResolution>600</x:HorizontalResolution>
+  <x:VerticalResolution>600</x:VerticalResolution>
+ </x:Print>
+ <x:Selected/>
+</x:WorksheetOptions>
+   </x:ExcelWorksheet>
+  </x:ExcelWorksheets>
+  <x:WindowHeight>9225</x:WindowHeight>
+  <x:WindowWidth>14940</x:WindowWidth>
+  <x:WindowTopX>240</x:WindowTopX>
+  <x:WindowTopY>120</x:WindowTopY>
+  <x:RefModeR1C1/>
+  <x:TabRatio>600</x:TabRatio>
+  <x:ActiveSheet>0</x:ActiveSheet>
+ </x:ExcelWorkbook>
+</xml><![endif]-->
+</head>
+<body link='blue' vlink='purple' >
+
+<table border='0' cellpadding='0' cellspacing='0' width='2391' style='border-collapse:collapse;
+table-layout:fixed;width:1793pt'>
+ <col class='x-1' width='973' style='mso-width-source:userset;background:none;width:729.75pt'/>
+ <col class='x-1' width='326' style='mso-width-source:userset;background:none;width:244.5pt'/>
+ <col class='x-1' width='376' style='mso-width-source:userset;background:none;width:282pt'/>
+ <col class='x-1' width='250' style='mso-width-source:userset;background:none;width:187.5pt'/>
+ <col class='x-1' width='99' style='mso-width-source:userset;background:none;width:74.25pt'/>
+ <col class='x-1' width='338' style='mso-width-source:userset;background:none;width:253.5pt'/>
+ <col class='x-1' width='29' style='mso-width-source:userset;background:none;width:21.75pt'/>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' width='973' style='height:12.75pt;width:729.75pt;'>import { createFileRoute</td>
+<td width='326' style='width:244.5pt;'>&nbsp;useNavigate } from "@tanstack/react-router";</td>
+<td colspan='5' width='1092' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'>import { useEffect</td>
+<td>&nbsp;useState } from "react";</td>
+<td colspan='5' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'>import { AppLayout } from "@/components/layout/AppLayout";</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'>import { supabase } from "@/integrations/supabase/client";</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'>import { Card</td>
+<td>&nbsp;CardContent</td>
+<td>&nbsp;CardHeader</td>
+<td>&nbsp;CardTitle } from "@/components/ui/card";</td>
+<td colspan='3' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'>import { Button } from "@/components/ui/button";</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'>import { Input } from "@/components/ui/input";</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'>import { Label } from "@/components/ui/label";</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'>import { Textarea } from "@/components/ui/textarea";</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'>import { TEMPLATES</td>
+<td>&nbsp;CERT_TYPES</td>
+<td>&nbsp;type TemplateId } from "@/components/certificates/templates";</td>
+<td colspan='4' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'>import { sha256</td>
+<td>&nbsp;buildCertPayload } from "@/lib/hash";</td>
+<td colspan='5' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'>import { toast } from "sonner";</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td colspan='7' height='17' style='mso-ignore:colspan;height:12.75pt;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'>export const Route = createFileRoute("/certificates/new")({ component: IssuePage });</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td colspan='7' height='17' style='mso-ignore:colspan;height:12.75pt;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'>function IssuePage() {</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp; </span>const navigate = useNavigate();</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp; </span>const [students</td>
+<td>&nbsp;setStudents] = useState&lt;any[]&gt;([]);</td>
+<td colspan='5' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp; </span>const [studentId</td>
+<td>&nbsp;setStudentId] = useState("");</td>
+<td colspan='5' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp; </span>const [internships</td>
+<td>&nbsp;setInternships] = useState&lt;any[]&gt;([]);</td>
+<td colspan='5' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp; </span>const [internshipId</td>
+<td>&nbsp;setInternshipId] = useState("");</td>
+<td colspan='5' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp; </span>const [type</td>
+<td>&nbsp;setType] = useState&lt;string&gt;(CERT_TYPES[0]);</td>
+<td colspan='5' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp; </span>const [template</td>
+<td>&nbsp;setTemplate] = useState&lt;TemplateId&gt;("classic-gold");</td>
+<td colspan='5' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp; </span>const [grade</td>
+<td>&nbsp;setGrade] = useState("A+");</td>
+<td colspan='5' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp; </span>const [project</td>
+<td>&nbsp;setProject] = useState("");</td>
+<td colspan='5' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp; </span>const [busy</td>
+<td>&nbsp;setBusy] = useState(false);</td>
+<td colspan='5' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td colspan='7' height='17' style='mso-ignore:colspan;height:12.75pt;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp; </span>useEffect(() =&gt; { supabase.from("students").select("id</td>
+<td>&nbsp;full_name</td>
+<td>&nbsp;student_id</td>
+<td>&nbsp;father_name</td>
+<td>&nbsp;school_college</td>
+<td>&nbsp;course_branch").then(({data})=&gt;setStudents(data??[])); }</td>
+<td>&nbsp;[]);</td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp; </span>useEffect(() =&gt; {</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp; </span>if (!studentId) { setInternships([]); return; }</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp; </span>supabase.from("internships").select("*").eq("student_id"</td>
+<td>&nbsp;studentId).then(({data})=&gt;{</td>
+<td colspan='5' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>setInternships(data??[]);</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>if (data?.[0]) setInternshipId(data[0].id);</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp; </span>});</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp; </span>}</td>
+<td>&nbsp;[studentId]);</td>
+<td colspan='5' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td colspan='7' height='17' style='mso-ignore:colspan;height:12.75pt;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp; </span>async function issue() {</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp; </span>if (!studentId) return toast.error("Pick a student");</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp; </span>const stu = students.find(s =&gt; s.id === studentId);</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp; </span>const intern = internships.find(i =&gt; i.id === internshipId);</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp; </span>setBusy(true);</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp; </span>try {</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>const { data: cert</td>
+<td>&nbsp;error } = await supabase.from("certificates").insert({</td>
+<td colspan='5' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>student_id: studentId</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>internship_id: internshipId || null</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>certificate_type: type</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>template</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>student_name: stu.full_name</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>father_name: stu.father_name</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>college_name: stu.school_college</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>course_name: stu.course_branch</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>internship_title: intern?.title ?? null</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>internship_domain: intern?.domain ?? null</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>technology: intern?.technology ?? null</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>duration_days: intern?.duration_days ?? null</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>start_date: intern?.joining_date ?? null</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>end_date: intern?.completion_date ?? null</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>project_details: project || intern?.project_details || null</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>grade</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>payload_hash: "pending"</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>}).select().single();</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>if (error) throw error;</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>const hash = await sha256(buildCertPayload(cert as any));</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>await supabase.from("certificates").update({ payload_hash: hash }).eq("id"</td>
+<td>&nbsp;cert.id);</td>
+<td colspan='5' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>toast.success("Certificate issued");</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>navigate({ to: "/certificates/$id"</td>
+<td>&nbsp;params: { id: cert.id } });</td>
+<td colspan='5' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp; </span>} catch (e: any) { toast.error(e.message); }</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp; </span>finally { setBusy(false); }</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp; </span>}</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td colspan='7' height='17' style='mso-ignore:colspan;height:12.75pt;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp; </span>return (</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp; </span>&lt;AppLayout title="Issue Certificate"&gt;</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;div className="grid lg:grid-cols-3 gap-6"&gt;</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;Card className="lg:col-span-2"&gt;</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;CardHeader&gt;&lt;CardTitle&gt;Certificate Details&lt;/CardTitle&gt;&lt;/CardHeader&gt;</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;CardContent className="grid md:grid-cols-2 gap-4"&gt;</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;div&gt;&lt;Label&gt;Student&lt;/Label&gt;</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;select className="h-9 px-3 border rounded-md w-full bg-white" value={studentId} onChange={e=&gt;setStudentId(e.target.value)}&gt;</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;option value=""&gt;Select student…&lt;/option&gt;</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>{students.map(s =&gt; &lt;option key={s.id} value={s.id}&gt;{s.student_id} — {s.full_name}&lt;/option&gt;)}</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;/select&gt;</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;/div&gt;</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;div&gt;&lt;Label&gt;Internship&lt;/Label&gt;</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;select className="h-9 px-3 border rounded-md w-full bg-white" value={internshipId} onChange={e=&gt;setInternshipId(e.target.value)}&gt;</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;option value=""&gt;None&lt;/option&gt;</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>{internships.map(i =&gt; &lt;option key={i.id} value={i.id}&gt;{i.internship_id} — {i.title}&lt;/option&gt;)}</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;/select&gt;</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;/div&gt;</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;div&gt;&lt;Label&gt;Certificate Type&lt;/Label&gt;</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;select className="h-9 px-3 border rounded-md w-full bg-white" value={type} onChange={e=&gt;setType(e.target.value)}&gt;</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>{CERT_TYPES.map(t =&gt; &lt;option key={t}&gt;{t}&lt;/option&gt;)}</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;/select&gt;</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;/div&gt;</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;div&gt;&lt;Label&gt;Grade&lt;/Label&gt;&lt;Input value={grade} onChange={e=&gt;setGrade(e.target.value)} /&gt;&lt;/div&gt;</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;div className="md:col-span-2"&gt;&lt;Label&gt;Project Details&lt;/Label&gt;&lt;Textarea value={project} onChange={e=&gt;setProject(e.target.value)} /&gt;&lt;/div&gt;</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;/CardContent&gt;</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;/Card&gt;</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;Card&gt;</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;CardHeader&gt;&lt;CardTitle&gt;Template&lt;/CardTitle&gt;&lt;/CardHeader&gt;</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;CardContent className="grid grid-cols-2 gap-2 max-h-[500px] overflow-y-auto"&gt;</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>{TEMPLATES.map(t =&gt; (</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;button key={t.id} onClick={()=&gt;setTemplate(t.id)}</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td colspan='2' height='17' style='mso-ignore:colspan;height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>className={`text-left p-3 border rounded-md transition ${template===t.id?"border-blue-600 ring-2 ring-blue-200":"border-slate-200 hover:border-slate-400"}`}&gt;</td>
+<td colspan='5' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;div className="h-12 rounded mb-2" style={{background: t.bg</td>
+<td>&nbsp;border: `3px solid ${t.border}`}}&gt;</td>
+<td colspan='5' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;div className="h-full m-1 rounded" style={{background: `linear-gradient(90deg</td>
+<td>&nbsp;${t.primary}</td>
+<td>&nbsp;${t.accent})`</td>
+<td>&nbsp;opacity: 0.4}} /&gt;</td>
+<td colspan='3' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;/div&gt;</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;div className="text-xs font-medium"&gt;{t.name}&lt;/div&gt;</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;/button&gt;</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>))}</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;/CardContent&gt;</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;/Card&gt;</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;/div&gt;</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>&lt;div className="mt-6 flex justify-end"&gt;&lt;Button onClick={issue} disabled={busy}&gt;{busy?"Issuing…":"Issue Certificate"}&lt;/Button&gt;&lt;/div&gt;</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp;&nbsp;&nbsp; </span>&lt;/AppLayout&gt;</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'><span style='mso-spacerun:yes;'>&nbsp; </span>);</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+ <tr height='17' style='mso-height-source:userset;height:12.75pt'>
+<td height='17' style='height:12.75pt;'>}</td>
+<td colspan='6' style='mso-ignore:colspan;'></td>
+ </tr>
+<![if supportMisalignedColumns]>
+ <tr height='0' style='display:none'>
+  <td width='973' style='width:729.75pt;'></td>
+  <td width='326' style='width:244.5pt;'></td>
+  <td width='376' style='width:282pt;'></td>
+  <td width='250' style='width:187.5pt;'></td>
+  <td width='99' style='width:74.25pt;'></td>
+  <td width='338' style='width:253.5pt;'></td>
+  <td width='29' style='width:21.75pt;'></td>
+ </tr>
+ <![endif]>
+</table>
+
+</body>
+
+</html>
